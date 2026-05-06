@@ -1,0 +1,243 @@
+/* ==========================================================================
+   1. CONFIGURAÇÕES GERAIS (Reset e Acessibilidade)
+   ========================================================================== */
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #000;
+    color: #fff;
+    line-height: 1.5;
+}
+
+/* Tipografia */
+h1 {
+    font-size: 40px;
+    color: #76cae8;
+    font-family: fantasy;
+    text-transform: uppercase;
+}
+
+h2 {
+    padding: 20px 10px;
+    text-align: center;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+}
+
+/* ==========================================================================
+   2. EFEITO 3D E BLOCOS DE CORES (Identidade Visual)
+   ========================================================================== */
+
+/* Regra Geral para todos os blocos 3D */
+.header, .yellow, .purple, .lightblue, .blue, .copyright-area {
+    border-bottom: 4px solid #000 !important; /* A linha preta recuperada */
+}
+
+.header {
+    text-align: center;
+    padding: 32px;
+    background-color: #2139a4;
+    border-top: 10px solid #464cdd;
+    border-right: 10px solid #464cdd;
+    border-bottom-left-radius: 25px;
+}
+
+.yellow {
+    background-color: #d9ab22;
+    border-top: 10px solid #ecb928;
+    border-right: 10px solid #ecb928;
+    border-top-right-radius: 25px;
+}
+
+.purple {
+    background-color: #7230dc;
+    border-top: 10px solid #b888e6;
+    border-right: 10px solid #b888e6;
+    border-top-right-radius: 25px;
+}
+
+.lightblue {
+    background-color: #76cae8;
+    border-top: 10px solid #8ce9f4;
+    border-right: 10px solid #8ce9f4;
+    border-top-right-radius: 25px;
+    color: #000; /* Texto preto para contraste no azul claro */
+}
+
+.blue {
+    background-color: #2139a4;
+    border-top: 10px solid #464cdd;
+    border-right: 10px solid #464cdd;
+    border-top-right-radius: 25px;
+    padding: 40px 20px;
+}
+
+/* Barra de Copyright (Baseada na Imagem 1) */
+.copyright-area {
+    background-color: #2139a4;
+    padding: 20px;
+    text-align: center;
+    border-top: 10px solid #464cdd;
+    border-right: 10px solid #464cdd;
+    border-top-right-radius: 15px;
+}
+
+/* ==========================================================================
+   3. NAVEGAÇÃO E LINKS (UX Mobile-First)
+   ========================================================================== */
+
+.divh6 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.divh6 a {
+    color: #76cae8;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.divh6 a:hover { text-decoration: underline; }
+
+/* Bloco Institucional (Links Empilhados - Imagem 1) */
+.institutional-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.institutional-container a {
+    color: #76cae8;
+    font-weight: bold;
+    text-decoration: underline;
+    font-size: 18px;
+    text-transform: uppercase;
+}
+
+/* Logo Mood 3D */
+.mood3d {
+    width: 120px;
+    height: auto;
+    vertical-align: middle;
+    margin-top: 10px;
+}
+
+/* ==========================================================================
+   4. COMPONENTES (Agenda, Notícias e Guias)
+   ========================================================================== */
+
+.calendar-container {
+    width: 90%;
+    max-width: 800px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 15px;
+    padding: 5px;
+}
+
+/* Grid de Notícias e Guias */
+.galleryy {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.post-item {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.post-item img {
+    width: 100%;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+/* Botão Ver Mais */
+.ver-mais-posts-button {
+    display: inline-block;
+    background-color: #2139a4;
+    color: white !important;
+    padding: 12px 24px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    h1 { font-size: 30px; }
+    .calendar-container iframe { height: 450px; }
+}
+/* --- ESTILO DO ACORDEÃO (EAD) --- */
+.accordion-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.ead-category {
+    background-color: rgba(255, 255, 255, 0.1);
+    margin-bottom: 15px;
+    border-radius: 12px;
+    border-left: 8px solid #d9ab22;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.ead-category[open] {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.ead-category summary {
+    padding: 20px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #fff;
+    cursor: pointer;
+    list-style: none; /* Esconde a setinha padrão */
+    display: flex;
+    align-items: center;
+    text-transform: uppercase;
+}
+
+.ead-category summary span {
+    margin-right: 15px;
+    font-size: 1.5rem;
+}
+
+/* Criando uma setinha customizada */
+.ead-category summary::after {
+    content: '▶';
+    margin-left: auto;
+    transition: 0.3s;
+    color: #d9ab22;
+}
+
+.ead-category[open] summary::after {
+    transform: rotate(90deg);
+}
+
+/* Ajuste das notícias dentro do acordeão */
+.ead-category .galleryy {
+    background-color: rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}

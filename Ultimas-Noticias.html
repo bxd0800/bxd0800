@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <title>Arquivo de Notícias</title>
+</head>
+<body>
+    <header></header>
+
+    <main>
+        <!-- Usamos o bloco Amarelo para destacar que aqui está o histórico completo -->
+        <section class="yellow" style="padding-bottom: 50px;">
+            <h2 class="news">TODAS AS NOTÍCIAS DA BAIXADA</h2>
+            
+            <!-- Onde as notícias serão injetadas -->
+            <div id="all-news-container" class="galleryy"></div>
+
+            <!-- Onde os botões de página (1, 2, 3...) aparecerão -->
+            <div id="pagination-buttons" style="text-align: center; padding: 20px;"></div>
+        </section>
+    </main>
+
+    <footer></footer>
+
+    <!-- SCRIPTS -->
+    <script src="scripts/template.js"></script>
+    
+    <!-- Script específico desta página para gerenciar a paginação -->
+    <script type="module" src="scripts/newsPaginationScript.js"></script>
+</body>
+</html>

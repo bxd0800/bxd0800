@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- O título da aba -->
+    <title>Início</title>
+</head>
+<body>
+    <!-- O template.js vai colocar o logo e o menu aqui -->
+    <header></header>
+
+    <main>
+        <!-- BLOCO AMARELO: AGENDA -->
+        <section class="yellow">
+            <h2 class="agenda">AGENDA DE GRATUIDADES BXD</h2>
+            <div class="calendar-container">
+                <iframe 
+                    src="https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=America%2FSao_Paulo&showPrint=0&mode=AGENDA&src=Y29sZXRpdm9tb29kM2RAZ21haWwuY29t&src=cHQtYnIuYnJhemlsaWFuI2hvbGlkYXlAZ3JvdXAudi5jYWxlbmRhci5nb29nbGUuY29t&color=%23039be5&color=%230b8043" 
+                    style="border:0" width="100%" height="600" frameborder="0" scrolling="no" title="Agenda BXD">
+                </iframe>
+            </div>
+            <div class="agenda-footer">
+                <p>Atualizado em tempo real. Conhece um evento? <a href="https://wa.me/5521981763121" target="_blank" style="color: #000; text-decoration: underline;">CHAMA NO WHATSAPP</a></p>
+            </div>
+        </section>
+
+        <!-- BLOCO ROXO: GUIAS DE ACESSO -->
+        <section class="purple">
+            <h2 class="ead" style="color: #d9ab22;">GUIAS DE CULTURA DIGITAL</h2>
+            <div class="galleryy">
+                <article class="post-item">
+                    <a href="EAD.html">
+                        <h3>Como encontrar cursos</h3>
+                        <p class="post-description">Um guia para nunca mais perder uma vaga gratuita na Baixada.</p>
+                        <button class="ver-mais-posts-button" style="margin-top: 10px;">Acessar Guia</button>
+                    </a>
+                </article>
+                <article class="post-item">
+                    <a href="Batalhas-de-Rima.html">
+                        <h3>Manual do MC</h3>
+                        <p class="post-description">Dicas de improviso e como organizar sua própria batalha de rima.</p>
+                        <button class="ver-mais-posts-button" style="margin-top: 10px;">Acessar Guia</button>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <!-- BLOCO AZUL CLARO: ÚLTIMAS NOTÍCIAS -->
+        <section class="lightblue">
+            <h2 class="news">ÚLTIMAS NOTÍCIAS</h2>
+            
+            <!-- É AQUI que o indexScript.js vai jogar as notícias do caderninho -->
+            <div id="latest-news-container" class="galleryy"></div> 
+
+            <div style="text-align: center; padding: 20px;">
+                <a href="Ultimas-Noticias.html" class="ver-mais-posts-button">Ver Todas as Notícias</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- O template.js vai colocar o Bloco Institucional e o Copyright aqui embaixo automaticamente -->
+    <footer></footer>
+
+    <!-- CARREGAMENTO DOS SCRIPTS -->
+    
+    <!-- 1. O Gabarito (Header/Footer/Metas) -->
+    <script src="scripts/template.js"></script>
+
+    <!-- 2. O Alimentador de Notícias (Obrigatório ser type="module") -->
+    <script type="module" src="scripts/indexScript.js"></script>
+
+</body>
+</html>
